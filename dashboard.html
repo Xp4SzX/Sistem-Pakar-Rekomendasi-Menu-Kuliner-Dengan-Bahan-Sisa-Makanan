@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - SisaBahan</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="./dist/output.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    .font-serif-heading { font-family: 'Playfair Display', serif; }
+  </style>
+</head>
+<body class="bg-[#F9F6EE] text-[#2C3E35] min-h-screen antialiased">
+
+  <header class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between border-b border-[#EBE5D5]">
+    <div class="flex items-center gap-3">
+      <div class="w-9 h-9 bg-[#1E3E2F] rounded-lg flex items-center justify-center">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-[#F9F6EE]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" />
+        </svg>
+      </div>
+      <div class="hidden sm:block">
+        <span class="font-bold text-base block tracking-tight text-[#1E3E2F]">SisaBahan</span>
+        <span class="text-[10px] text-[#8C6D53] -mt-1 block">Sistem Pakar Rekomendasi Menu</span>
+      </div>
+    </div>
+    
+    <nav class="flex items-center gap-6 text-sm font-medium text-[#4A5D53]">
+      <a href="#" class="hover:text-[#1E3E2F]">Fitur</a>
+      <a href="#" class="hover:text-[#1E3E2F]">Rekomendasi</a>
+      <a href="#" class="hover:text-[#1E3E2F]">Cara Kerja</a>
+      <div class="w-8 h-8 rounded-full bg-[#1E3E2F] flex items-center justify-center text-[#F9F6EE] text-xs shadow-sm cursor-pointer">
+        JD
+      </div>
+    </nav>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-6 py-10">
+    <div class="mb-10">
+      <h1 class="text-3xl font-bold text-[#1E3E2F]">Rekomendasi Menu Berdasarkan Sisa Bahan</h1>
+      <p class="text-[#73847A] mt-1">Pilih bahan yang tersedia untuk mendapatkan rekomendasi yang paling sesuai.</p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      
+      <div class="lg:col-span-4 space-y-6">
+        <div class="bg-white border border-[#EBE5D5] p-6 rounded-3xl shadow-sm">
+          <h2 class="font-bold text-lg text-[#1E3E2F] mb-4">Input Bahan Makanan</h2>
+          
+          <div class="relative mb-6">
+            <span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+              <i class="fa-solid fa-magnifying-glass text-[#A0AFA6] text-sm"></i>
+            </span>
+            <input type="text" 
+              class="block w-full bg-[#FAF8F5] border border-[#EBE5D5] rounded-xl py-2.5 pl-10 pr-3 text-sm placeholder-[#A0AFA6] focus:outline-none focus:ring-1 focus:ring-[#1E3E2F] focus:border-[#1E3E2F] transition" 
+              placeholder="Cari atau ketik nama bahan...">
+          </div>
+
+          <p class="text-xs font-medium text-[#8C6D53] uppercase tracking-wider mb-4">Bahan Terpilih</p>
+          
+          <div class="flex flex-wrap gap-2 mb-8">
+            <div class="inline-flex items-center gap-2 bg-[#F0E6D2] border border-[#E1D7C4] px-3 py-1.5 rounded-full text-sm text-[#1E3E2F] transition-all hover:border-[#1E3E2F]">
+              <i class="fa-solid fa-leaf text-[10px]"></i> Bawang
+              <button class="hover:text-[#B25E29]"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="inline-flex items-center gap-2 bg-[#1E3E2F] px-3 py-1.5 rounded-full text-sm text-white shadow-md">
+              Bawang Merah
+              <button class="text-white/70 hover:text-white"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="inline-flex items-center gap-2 bg-[#F0E6D2] border border-[#E1D7C4] px-3 py-1.5 rounded-full text-sm text-[#1E3E2F]">
+              Bawang Putih
+              <button class="hover:text-[#B25E29]"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="inline-flex items-center gap-2 bg-[#F0E6D2] border border-[#E1D7C4] px-3 py-1.5 rounded-full text-sm text-[#1E3E2F]">
+              Daun Bawang
+              <button class="hover:text-[#B25E29]"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-3 border-t border-[#F5F1E8] pt-6">
+            <button class="w-full bg-[#1E3E2F] text-[#F9F6EE] px-6 py-3 rounded-xl font-semibold hover:bg-[#152C21] transition shadow-lg shadow-[#1e3e2f]/10">
+              Analisis Menu
+            </button>
+            <button class="w-full bg-[#FAF8F5] border border-[#EBE5D5] text-[#73847A] px-6 py-3 rounded-xl font-semibold hover:bg-white transition">
+              Reset
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-8">
+        <div class="bg-white/60 border border-[#EBE5D5] p-8 rounded-3xl min-h-[500px] flex flex-col relative overflow-hidden">
+          
+          <div class="flex items-center justify-between mb-8">
+            <h2 class="font-bold text-xl text-[#1E3E2F]">Hasil Rekomendasi</h2>
+            <div class="px-3 py-1 bg-[#FDF1E8] border border-[#FBE0CD] text-[#B25E29] rounded-lg text-xs font-bold">
+              Siap menganalisis bahan Anda
+            </div>
+          </div>
+
+          <div class="flex-grow flex flex-col items-center justify-center text-center">
+            <div class="w-20 h-20 bg-[#F0E6D2] rounded-full flex items-center justify-center mb-6">
+              <i class="fa-solid fa-utensils text-[#1E3E2F] text-3xl"></i>
+            </div>
+            <h3 class="text-xl font-bold text-[#1E3E2F]">Belum ada rekomendasi</h3>
+            <p class="text-[#73847A] max-w-xs mt-2 leading-relaxed">
+              Pilih beberapa bahan terlebih dahulu, lalu klik tombol <span class="font-bold text-[#1E3E2F]">Analisis Menu</span> untuk melihat hasil.
+            </p>
+          </div>
+
+          <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-[#F0E6D2] rounded-full blur-[80px] opacity-40"></div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+</body>
+</html>
