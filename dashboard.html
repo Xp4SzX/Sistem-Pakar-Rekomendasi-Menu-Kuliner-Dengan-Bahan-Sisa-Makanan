@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -57,37 +57,23 @@
             <span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
               <i class="fa-solid fa-magnifying-glass text-[#A0AFA6] text-sm"></i>
             </span>
-            <input type="text" 
+            <input id="ingredient-search" type="text" 
               class="block w-full bg-[#FAF8F5] border border-[#EBE5D5] rounded-xl py-2.5 pl-10 pr-3 text-sm placeholder-[#A0AFA6] focus:outline-none focus:ring-1 focus:ring-[#1E3E2F] focus:border-[#1E3E2F] transition" 
-              placeholder="Cari atau ketik nama bahan...">
+              placeholder="Cari atau ketik kode bahan...">
           </div>
 
           <p class="text-xs font-medium text-[#8C6D53] uppercase tracking-wider mb-4">Bahan Terpilih</p>
           
-          <div class="flex flex-wrap gap-2 mb-8">
-            <div class="inline-flex items-center gap-2 bg-[#F0E6D2] border border-[#E1D7C4] px-3 py-1.5 rounded-full text-sm text-[#1E3E2F] transition-all hover:border-[#1E3E2F]">
-              <i class="fa-solid fa-leaf text-[10px]"></i> Bawang
-              <button class="hover:text-[#B25E29]"><i class="fa-solid fa-xmark"></i></button>
-            </div>
-            <div class="inline-flex items-center gap-2 bg-[#1E3E2F] px-3 py-1.5 rounded-full text-sm text-white shadow-md">
-              Bawang Merah
-              <button class="text-white/70 hover:text-white"><i class="fa-solid fa-xmark"></i></button>
-            </div>
-            <div class="inline-flex items-center gap-2 bg-[#F0E6D2] border border-[#E1D7C4] px-3 py-1.5 rounded-full text-sm text-[#1E3E2F]">
-              Bawang Putih
-              <button class="hover:text-[#B25E29]"><i class="fa-solid fa-xmark"></i></button>
-            </div>
-            <div class="inline-flex items-center gap-2 bg-[#F0E6D2] border border-[#E1D7C4] px-3 py-1.5 rounded-full text-sm text-[#1E3E2F]">
-              Daun Bawang
-              <button class="hover:text-[#B25E29]"><i class="fa-solid fa-xmark"></i></button>
-            </div>
-          </div>
+          <div id="selected-ingredients" class="flex flex-wrap gap-2 mb-8"></div>
+
+          <p class="text-xs font-medium text-[#8C6D53] uppercase tracking-wider mb-4">Daftar Bahan</p>
+          <div id="ingredient-list" class="grid grid-cols-2 gap-2 mb-8"></div>
 
           <div class="flex flex-col gap-3 border-t border-[#F5F1E8] pt-6">
-            <button class="w-full bg-[#1E3E2F] text-[#F9F6EE] px-6 py-3 rounded-xl font-semibold hover:bg-[#152C21] transition shadow-lg shadow-[#1e3e2f]/10">
+            <button id="recommend-btn" class="w-full bg-[#1E3E2F] text-[#F9F6EE] px-6 py-3 rounded-xl font-semibold hover:bg-[#152C21] transition shadow-lg shadow-[#1e3e2f]/10">
               Analisis Menu
             </button>
-            <button class="w-full bg-[#FAF8F5] border border-[#EBE5D5] text-[#73847A] px-6 py-3 rounded-xl font-semibold hover:bg-white transition">
+            <button id="reset-btn" class="w-full bg-[#FAF8F5] border border-[#EBE5D5] text-[#73847A] px-6 py-3 rounded-xl font-semibold hover:bg-white transition">
               Reset
             </button>
           </div>
@@ -104,7 +90,7 @@
             </div>
           </div>
 
-          <div class="flex-grow flex flex-col items-center justify-center text-center">
+          <div id="recommendation-results" class="flex-grow flex flex-col items-center justify-center text-center">
             <div class="w-20 h-20 bg-[#F0E6D2] rounded-full flex items-center justify-center mb-6">
               <i class="fa-solid fa-utensils text-[#1E3E2F] text-3xl"></i>
             </div>

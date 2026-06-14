@@ -1,14 +1,27 @@
 from dataclasses import dataclass
+from typing import List
 
 
 @dataclass
 class Ingredient:
-    name: str
+    code: str
     weight: float
-    required: bool = False
 
 
 @dataclass
 class Menu:
+    code: str
     name: str
-    ingredients: list[Ingredient]
+    threshold: float
+    ingredients: List[Ingredient]
+
+    def to_dict(self) -> dict:
+        return {
+            'code': self.code,
+            'name': self.name,
+            'threshold': self.threshold,
+            'ingredients': [
+                {'code': ingredient.code, 'weight': ingredient.weight}
+                for ingredient in self.ingredients
+            ],
+        }
