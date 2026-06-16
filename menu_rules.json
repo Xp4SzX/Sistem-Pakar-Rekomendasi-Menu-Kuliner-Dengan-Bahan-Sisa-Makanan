@@ -1,0 +1,1024 @@
+[
+  {
+    "code": "M1",
+    "name": "Nasi Goreng",
+    "threshold": 0.7,
+    "ingredients": [
+      {
+        "code": "B01",
+        "weight": 0.45
+      },
+      {
+        "code": "B05",
+        "weight": 0.2
+      },
+      {
+        "code": "B02",
+        "weight": 0.15
+      },
+      {
+        "code": "B03",
+        "weight": 0.08
+      },
+      {
+        "code": "B04",
+        "weight": 0.08
+      },
+      {
+        "code": "B06",
+        "weight": 0.02
+      },
+      {
+        "code": "B07",
+        "weight": 0.02
+      }
+    ]
+  },
+  {
+    "code": "M2",
+    "name": "Mie Goreng",
+    "threshold": 0.7,
+    "ingredients": [
+      {
+        "code": "B08",
+        "weight": 0.45
+      },
+      {
+        "code": "B10",
+        "weight": 0.2
+      },
+      {
+        "code": "B05",
+        "weight": 0.15
+      },
+      {
+        "code": "B09",
+        "weight": 0.1
+      },
+      {
+        "code": "B02",
+        "weight": 0.05
+      },
+      {
+        "code": "B03",
+        "weight": 0.03
+      },
+      {
+        "code": "B04",
+        "weight": 0.02
+      }
+    ]
+  },
+  {
+    "code": "M3",
+    "name": "Sate Ayam",
+    "threshold": 0.7,
+    "ingredients": [
+      {
+        "code": "B11",
+        "weight": 0.5
+      },
+      {
+        "code": "B12",
+        "weight": 0.2
+      },
+      {
+        "code": "B02",
+        "weight": 0.15
+      },
+      {
+        "code": "B04",
+        "weight": 0.07
+      },
+      {
+        "code": "B03",
+        "weight": 0.05
+      },
+      {
+        "code": "B06",
+        "weight": 0.03
+      }
+    ]
+  },
+  {
+    "code": "M4",
+    "name": "Rendang",
+    "threshold": 0.7,
+    "ingredients": [
+      {
+        "code": "B13",
+        "weight": 0.45
+      },
+      {
+        "code": "B14",
+        "weight": 0.25
+      },
+      {
+        "code": "B06",
+        "weight": 0.1
+      },
+      {
+        "code": "B15",
+        "weight": 0.05
+      },
+      {
+        "code": "B16",
+        "weight": 0.05
+      },
+      {
+        "code": "B17",
+        "weight": 0.04
+      },
+      {
+        "code": "B04",
+        "weight": 0.03
+      },
+      {
+        "code": "B03",
+        "weight": 0.03
+      }
+    ]
+  },
+  {
+    "code": "M5",
+    "name": "Soto Ayam",
+    "threshold": 0.7,
+    "ingredients": [
+      {
+        "code": "B10",
+        "weight": 0.4
+      },
+      {
+        "code": "B20",
+        "weight": 0.2
+      },
+      {
+        "code": "B14",
+        "weight": 0.15
+      },
+      {
+        "code": "B18",
+        "weight": 0.07
+      },
+      {
+        "code": "B16",
+        "weight": 0.06
+      },
+      {
+        "code": "B15",
+        "weight": 0.04
+      },
+      {
+        "code": "B19",
+        "weight": 0.04
+      },
+      {
+        "code": "B03",
+        "weight": 0.04
+      }
+    ]
+  },
+  {
+    "code": "M6",
+    "name": "Gado-Gado",
+    "threshold": 0.7,
+    "ingredients": [
+      {
+        "code": "B21",
+        "weight": 0.35
+      },
+      {
+        "code": "B12",
+        "weight": 0.25
+      },
+      {
+        "code": "B22",
+        "weight": 0.12
+      },
+      {
+        "code": "B23",
+        "weight": 0.12
+      },
+      {
+        "code": "B05",
+        "weight": 0.1
+      },
+      {
+        "code": "B24",
+        "weight": 0.03
+      },
+      {
+        "code": "B02",
+        "weight": 0.03
+      }
+    ]
+  },
+  {
+    "code": "M7",
+    "name": "Bakso",
+    "threshold": 0.7,
+    "ingredients": [
+      {
+        "code": "B25",
+        "weight": 0.4
+      },
+      {
+        "code": "B27",
+        "weight": 0.25
+      },
+      {
+        "code": "B08",
+        "weight": 0.15
+      },
+      {
+        "code": "B26",
+        "weight": 0.12
+      },
+      {
+        "code": "B03",
+        "weight": 0.06
+      },
+      {
+        "code": "B07",
+        "weight": 0.02
+      }
+    ]
+  },
+  {
+    "code": "M8",
+    "name": "Rawon",
+    "threshold": 0.7,
+    "ingredients": [
+      {
+        "code": "B13",
+        "weight": 0.45
+      },
+      {
+        "code": "B28",
+        "weight": 0.25
+      },
+      {
+        "code": "B04",
+        "weight": 0.08
+      },
+      {
+        "code": "B03",
+        "weight": 0.08
+      },
+      {
+        "code": "B16",
+        "weight": 0.05
+      },
+      {
+        "code": "B15",
+        "weight": 0.05
+      },
+      {
+        "code": "B19",
+        "weight": 0.04
+      }
+    ]
+  },
+  {
+    "code": "M9",
+    "name": "Ayam Goreng",
+    "threshold": 0.7,
+    "ingredients": [
+      {
+        "code": "B10",
+        "weight": 0.5
+      },
+      {
+        "code": "B30",
+        "weight": 0.2
+      },
+      {
+        "code": "B03",
+        "weight": 0.12
+      },
+      {
+        "code": "B18",
+        "weight": 0.08
+      },
+      {
+        "code": "B29",
+        "weight": 0.06
+      },
+      {
+        "code": "B07",
+        "weight": 0.04
+      }
+    ]
+  },
+  {
+    "code": "M10",
+    "name": "Pecel",
+    "threshold": 0.7,
+    "ingredients": [
+      {
+        "code": "B21",
+        "weight": 0.4
+      },
+      {
+        "code": "B12",
+        "weight": 0.3
+      },
+      {
+        "code": "B31",
+        "weight": 0.15
+      },
+      {
+        "code": "B06",
+        "weight": 0.07
+      },
+      {
+        "code": "B03",
+        "weight": 0.05
+      },
+      {
+        "code": "B32",
+        "weight": 0.03
+      }
+    ]
+  },
+  {
+    "code": "M11",
+    "name": "Sayur Asem",
+    "threshold": 0.7,
+    "ingredients": [
+      {
+        "code": "B33",
+        "weight": 0.25
+      },
+      {
+        "code": "B34",
+        "weight": 0.25
+      },
+      {
+        "code": "B35",
+        "weight": 0.2
+      },
+      {
+        "code": "B37",
+        "weight": 0.1
+      },
+      {
+        "code": "B36",
+        "weight": 0.1
+      },
+      {
+        "code": "B04",
+        "weight": 0.06
+      },
+      {
+        "code": "B06",
+        "weight": 0.04
+      }
+    ]
+  },
+  {
+    "code": "M12",
+    "name": "Capcay",
+    "threshold": 0.7,
+    "ingredients": [
+      {
+        "code": "B38",
+        "weight": 0.25
+      },
+      {
+        "code": "B39",
+        "weight": 0.25
+      },
+      {
+        "code": "B40",
+        "weight": 0.2
+      },
+      {
+        "code": "B41",
+        "weight": 0.15
+      },
+      {
+        "code": "B42",
+        "weight": 0.1
+      },
+      {
+        "code": "B03",
+        "weight": 0.05
+      }
+    ]
+  },
+  {
+    "code": "M13",
+    "name": "Tempe Orek",
+    "threshold": 0.7,
+    "ingredients": [
+      {
+        "code": "B23",
+        "weight": 0.5
+      },
+      {
+        "code": "B02",
+        "weight": 0.2
+      },
+      {
+        "code": "B31",
+        "weight": 0.12
+      },
+      {
+        "code": "B06",
+        "weight": 0.08
+      },
+      {
+        "code": "B04",
+        "weight": 0.05
+      },
+      {
+        "code": "B03",
+        "weight": 0.05
+      }
+    ]
+  },
+  {
+    "code": "M14",
+    "name": "Tahu Tek",
+    "threshold": 0.7,
+    "ingredients": [
+      {
+        "code": "B22",
+        "weight": 0.35
+      },
+      {
+        "code": "B45",
+        "weight": 0.2
+      },
+      {
+        "code": "B12",
+        "weight": 0.15
+      },
+      {
+        "code": "B43",
+        "weight": 0.1
+      },
+      {
+        "code": "B24",
+        "weight": 0.1
+      },
+      {
+        "code": "B44",
+        "weight": 0.05
+      },
+      {
+        "code": "B51",
+        "weight": 0.03
+      },
+      {
+        "code": "B06",
+        "weight": 0.02
+      }
+    ]
+  },
+  {
+    "code": "M15",
+    "name": "Lontong Sayur",
+    "threshold": 0.7,
+    "ingredients": [
+      {
+        "code": "B24",
+        "weight": 0.35
+      },
+      {
+        "code": "B14",
+        "weight": 0.25
+      },
+      {
+        "code": "B35",
+        "weight": 0.15
+      },
+      {
+        "code": "B22",
+        "weight": 0.1
+      },
+      {
+        "code": "B05",
+        "weight": 0.1
+      },
+      {
+        "code": "B06",
+        "weight": 0.03
+      },
+      {
+        "code": "B03",
+        "weight": 0.02
+      }
+    ]
+  },
+  {
+    "code": "M16",
+    "name": "Opor Ayam",
+    "threshold": 0.7,
+    "ingredients": [
+      {
+        "code": "B10",
+        "weight": 0.45
+      },
+      {
+        "code": "B14",
+        "weight": 0.25
+      },
+      {
+        "code": "B18",
+        "weight": 0.08
+      },
+      {
+        "code": "B16",
+        "weight": 0.06
+      },
+      {
+        "code": "B15",
+        "weight": 0.05
+      },
+      {
+        "code": "B04",
+        "weight": 0.04
+      },
+      {
+        "code": "B03",
+        "weight": 0.04
+      },
+      {
+        "code": "B19",
+        "weight": 0.03
+      }
+    ]
+  },
+  {
+    "code": "M17",
+    "name": "Sambal Goreng Kentang",
+    "threshold": 0.7,
+    "ingredients": [
+      {
+        "code": "B44",
+        "weight": 0.4
+      },
+      {
+        "code": "B46",
+        "weight": 0.25
+      },
+      {
+        "code": "B14",
+        "weight": 0.15
+      },
+      {
+        "code": "B06",
+        "weight": 0.1
+      },
+      {
+        "code": "B04",
+        "weight": 0.04
+      },
+      {
+        "code": "B03",
+        "weight": 0.04
+      },
+      {
+        "code": "B15",
+        "weight": 0.02
+      }
+    ]
+  },
+  {
+    "code": "M18",
+    "name": "Pempek",
+    "threshold": 0.7,
+    "ingredients": [
+      {
+        "code": "B47",
+        "weight": 0.35
+      },
+      {
+        "code": "B26",
+        "weight": 0.25
+      },
+      {
+        "code": "B31",
+        "weight": 0.15
+      },
+      {
+        "code": "B48",
+        "weight": 0.1
+      },
+      {
+        "code": "B05",
+        "weight": 0.08
+      },
+      {
+        "code": "B03",
+        "weight": 0.05
+      },
+      {
+        "code": "B06",
+        "weight": 0.02
+      }
+    ]
+  },
+  {
+    "code": "M19",
+    "name": "Tongseng",
+    "threshold": 0.7,
+    "ingredients": [
+      {
+        "code": "B49",
+        "weight": 0.45
+      },
+      {
+        "code": "B14",
+        "weight": 0.2
+      },
+      {
+        "code": "B02",
+        "weight": 0.12
+      },
+      {
+        "code": "B50",
+        "weight": 0.1
+      },
+      {
+        "code": "B06",
+        "weight": 0.05
+      },
+      {
+        "code": "B04",
+        "weight": 0.04
+      },
+      {
+        "code": "B03",
+        "weight": 0.04
+      }
+    ]
+  },
+  {
+    "code": "M20",
+    "name": "Ketoprak",
+    "threshold": 0.7,
+    "ingredients": [
+      {
+        "code": "B22",
+        "weight": 0.25
+      },
+      {
+        "code": "B24",
+        "weight": 0.25
+      },
+      {
+        "code": "B12",
+        "weight": 0.2
+      },
+      {
+        "code": "B20",
+        "weight": 0.15
+      },
+      {
+        "code": "B43",
+        "weight": 0.1
+      },
+      {
+        "code": "B51",
+        "weight": 0.03
+      },
+      {
+        "code": "B03",
+        "weight": 0.02
+      }
+    ]
+  },
+  {
+    "code": "M21",
+    "name": "Nasi Uduk",
+    "threshold": 0.7,
+    "ingredients": [
+      {
+        "code": "B01",
+        "weight": 0.5
+      },
+      {
+        "code": "B14",
+        "weight": 0.25
+      },
+      {
+        "code": "B16",
+        "weight": 0.08
+      },
+      {
+        "code": "B15",
+        "weight": 0.07
+      },
+      {
+        "code": "B19",
+        "weight": 0.06
+      },
+      {
+        "code": "B07",
+        "weight": 0.04
+      }
+    ]
+  },
+  {
+    "code": "M22",
+    "name": "Mie Aceh",
+    "threshold": 0.7,
+    "ingredients": [
+      {
+        "code": "B08",
+        "weight": 0.45
+      },
+      {
+        "code": "B13",
+        "weight": 0.2
+      },
+      {
+        "code": "B06",
+        "weight": 0.1
+      },
+      {
+        "code": "B18",
+        "weight": 0.08
+      },
+      {
+        "code": "B29",
+        "weight": 0.07
+      },
+      {
+        "code": "B03",
+        "weight": 0.05
+      },
+      {
+        "code": "B04",
+        "weight": 0.05
+      }
+    ]
+  },
+  {
+    "code": "M23",
+    "name": "Lalapan",
+    "threshold": 0.7,
+    "ingredients": [
+      {
+        "code": "B56",
+        "weight": 0.45
+      },
+      {
+        "code": "B55",
+        "weight": 0.25
+      },
+      {
+        "code": "B52",
+        "weight": 0.12
+      },
+      {
+        "code": "B50",
+        "weight": 0.1
+      },
+      {
+        "code": "B53",
+        "weight": 0.08
+      }
+    ]
+  },
+  {
+    "code": "M24",
+    "name": "Karedok",
+    "threshold": 0.7,
+    "ingredients": [
+      {
+        "code": "B57",
+        "weight": 0.4
+      },
+      {
+        "code": "B12",
+        "weight": 0.3
+      },
+      {
+        "code": "B31",
+        "weight": 0.15
+      },
+      {
+        "code": "B06",
+        "weight": 0.07
+      },
+      {
+        "code": "B58",
+        "weight": 0.05
+      },
+      {
+        "code": "B32",
+        "weight": 0.03
+      }
+    ]
+  },
+  {
+    "code": "M25",
+    "name": "Soto Betawi",
+    "threshold": 0.7,
+    "ingredients": [
+      {
+        "code": "B13",
+        "weight": 0.3
+      },
+      {
+        "code": "B59",
+        "weight": 0.2
+      },
+      {
+        "code": "B14",
+        "weight": 0.15
+      },
+      {
+        "code": "B60",
+        "weight": 0.15
+      },
+      {
+        "code": "B44",
+        "weight": 0.08
+      },
+      {
+        "code": "B61",
+        "weight": 0.06
+      },
+      {
+        "code": "B16",
+        "weight": 0.03
+      },
+      {
+        "code": "B03",
+        "weight": 0.03
+      }
+    ]
+  },
+  {
+    "code": "M26",
+    "name": "Nasi Kuning",
+    "threshold": 0.7,
+    "ingredients": [
+      {
+        "code": "B01",
+        "weight": 0.5
+      },
+      {
+        "code": "B18",
+        "weight": 0.2
+      },
+      {
+        "code": "B14",
+        "weight": 0.15
+      },
+      {
+        "code": "B16",
+        "weight": 0.06
+      },
+      {
+        "code": "B19",
+        "weight": 0.05
+      },
+      {
+        "code": "B07",
+        "weight": 0.04
+      }
+    ]
+  },
+  {
+    "code": "M27",
+    "name": "Telur Balado",
+    "threshold": 0.7,
+    "ingredients": [
+      {
+        "code": "B05",
+        "weight": 0.5
+      },
+      {
+        "code": "B62",
+        "weight": 0.25
+      },
+      {
+        "code": "B04",
+        "weight": 0.08
+      },
+      {
+        "code": "B03",
+        "weight": 0.07
+      },
+      {
+        "code": "B61",
+        "weight": 0.06
+      },
+      {
+        "code": "B63",
+        "weight": 0.02
+      },
+      {
+        "code": "B07",
+        "weight": 0.02
+      }
+    ]
+  },
+  {
+    "code": "M28",
+    "name": "Tahu Gejrot",
+    "threshold": 0.7,
+    "ingredients": [
+      {
+        "code": "B64",
+        "weight": 0.5
+      },
+      {
+        "code": "B31",
+        "weight": 0.2
+      },
+      {
+        "code": "B48",
+        "weight": 0.12
+      },
+      {
+        "code": "B06",
+        "weight": 0.08
+      },
+      {
+        "code": "B04",
+        "weight": 0.05
+      },
+      {
+        "code": "B03",
+        "weight": 0.05
+      }
+    ]
+  },
+  {
+    "code": "M29",
+    "name": "Empal Gentong",
+    "threshold": 0.7,
+    "ingredients": [
+      {
+        "code": "B13",
+        "weight": 0.45
+      },
+      {
+        "code": "B14",
+        "weight": 0.25
+      },
+      {
+        "code": "B18",
+        "weight": 0.1
+      },
+      {
+        "code": "B15",
+        "weight": 0.06
+      },
+      {
+        "code": "B16",
+        "weight": 0.06
+      },
+      {
+        "code": "B17",
+        "weight": 0.04
+      },
+      {
+        "code": "B03",
+        "weight": 0.04
+      }
+    ]
+  },
+  {
+    "code": "M30",
+    "name": "Gudeg",
+    "threshold": 0.7,
+    "ingredients": [
+      {
+        "code": "B65",
+        "weight": 0.4
+      },
+      {
+        "code": "B31",
+        "weight": 0.2
+      },
+      {
+        "code": "B14",
+        "weight": 0.15
+      },
+      {
+        "code": "B05",
+        "weight": 0.12
+      },
+      {
+        "code": "B19",
+        "weight": 0.05
+      },
+      {
+        "code": "B15",
+        "weight": 0.05
+      },
+      {
+        "code": "B03",
+        "weight": 0.03
+      }
+    ]
+  }
+]
