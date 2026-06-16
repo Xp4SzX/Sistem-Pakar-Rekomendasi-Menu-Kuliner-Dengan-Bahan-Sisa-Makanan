@@ -106,3 +106,18 @@ Perhitungan Threshold
     │
     ▼
 Rekomendasi Menu
+
+---
+
+## ✨ Anggota Kelompok
+
+### Kelompok 5
+
+- Arrafi Hilmi 23552011388
+- Naufal Aulia Nuchrizal 23552011366
+- Arizal Junior 23552011310
+- Salsabila Syazwani 23552011402
+- lisa Ayu Aryanti 23552011432
+- Sheila Nur Hamidah 23552011398
+
+---
