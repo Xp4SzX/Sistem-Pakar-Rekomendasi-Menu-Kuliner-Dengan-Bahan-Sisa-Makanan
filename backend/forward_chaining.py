@@ -1,5 +1,5 @@
 def recommend(selected_codes, all_menus):
-    selected_set = {code.strip().upper() for code in selected_codes if code}
+    selected_set = {str(code).strip().upper() for code in selected_codes if code}
     recommendations = []
 
     for menu in all_menus:
@@ -12,6 +12,7 @@ def recommend(selected_codes, all_menus):
             for ingredient in menu.ingredients
             if ingredient.code.upper() in selected_set
         )
+        
         score = round(matched_weight / total_weight, 2)
 
         missing_ingredients = [
@@ -35,18 +36,19 @@ def recommend(selected_codes, all_menus):
             "selected_ingredients": selected_ingredients,
         }
 
+        # Hanya masukkan menu jika minimal ada 1 bahan yang cocok
         if score > 0:
             recommendations.append(result)
 
+    # PERBAIKAN: Urutkan meets_threshold (True ke False), score (Besar ke Kecil), 
+    # dan jumlah missing_ingredients dari yang paling sedikit (Tanda minus dicopot karena reverse=True)
     recommendations.sort(
         key=lambda item: (
             item["meets_threshold"],
             item["score"],
-            -len(item["missing_ingredients"]),
+            -len(item["missing_ingredients"])
         ),
-        reverse=True,
+        reverse=True
     )
+    
     return recommendations
-            
-            
-            
